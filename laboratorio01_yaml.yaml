@@ -1,0 +1,71 @@
+persona: 
+  nombre: Ana Perez
+  edad: 28
+
+  #el contacto de la persona incluye el email y telefono
+  contacto:
+    email: ana.perez@email.com
+    telefono: +51 999 888 777
+
+  #Los intereses de Ana
+  intereses: 
+    -programación 
+    -ciberseguridad 
+    -viajes 
+    -lectura
+
+  #Información académica  
+  estudios: 
+    primarios:
+      grado: Bachiller
+      carrera: Ingeniería de Sistemas
+      universidad: UNI
+      año_egreso: 2019
+    secundarios:
+        grado: Maestra
+        carrera: Seguridad Informática
+        universidad: PUCP
+        año_egreso: 2022
+
+  #Información laboral
+  servicios: 
+    responsable: 
+      nombre: Anthony Gonzalo Quispe Cordova
+      telefono: 935346278
+      oficina: Oficina de Tecnologías de la Información
+    
+    web: 
+      dominio: mipagina.com
+      ssl: true
+      puertos: 80 443
+    
+    base_datos: 
+      motor: PostgreSQL
+      usuario: admin
+      password: s3curepass
+      
+  #Información de la empresa  
+  empleados: 
+      - nombre: Juan Torres
+        cargo: Backend Developer
+        hobbies: ajedrez series
+    
+      - nombre: Luca Rios
+        cargo: DevOps Engineer
+        hobbies: correr cocina
+
+  #Inventario de equipos      
+  inventario: 
+    laptops: 
+      - marca: Dell 
+        modelo: Inspiron 
+        codigo: A123        
+      - marca: Lenovo 
+        modelo: ThinkPad 
+        codigo: B456 
+    monitores: 6
+    impresoras:
+      - marca: HP 
+        tipo: Láser 
+      - marca: Epson 
+        tipo: Inyección 
